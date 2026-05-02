@@ -3,21 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Atlas Souk — boutique en ligne inspirée de l'artisanat marocain : huile d'argan, tapis, lanternes, thé et accessoires." />
-  <title>Atlas Souk — Boutique Marocaine</title>
+  <meta name="description" content="Atlas Souk — Authentic Moroccan craftsmanship: argan oil, rugs, lanterns, tea & lifestyle accessories." />
+  <title>Atlas Souk — Moroccan Artisan Boutique</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Announcement bar -->
   <div class="top-banner">
-    <span data-i18n="top_banner">Livraison disponible en Italie & France · Paiement à la livraison / WhatsApp</span>
+    <div class="banner-inner">
+      <span class="banner-dot"></span>
+      <span data-i18n="top_banner">Free shipping to Italy & France · WhatsApp orders · Cash on delivery</span>
+      <span class="banner-dot"></span>
+    </div>
   </div>
 
+  <!-- Header -->
   <header class="site-header" id="navbar">
     <a class="brand" href="#home" aria-label="Atlas Souk home">
-      <span class="brand-mark">◆</span>
+      <div class="brand-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <polygon points="16,2 20,12 30,12 22,18 25,30 16,24 7,30 10,18 2,12 12,12" fill="currentColor" opacity="0.9"/>
+        </svg>
+      </div>
       <span class="brand-text">Atlas Souk</span>
     </a>
 
@@ -26,10 +36,10 @@
     </button>
 
     <nav class="nav-links" id="nav-links">
-      <a href="#home" data-i18n="nav_home">Accueil</a>
-      <a href="#products" data-i18n="nav_products">Produits</a>
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#products" data-i18n="nav_products">Shop</a>
       <a href="#collections" data-i18n="nav_collections">Collections</a>
-      <a href="#about" data-i18n="nav_about">À propos</a>
+      <a href="#about" data-i18n="nav_about">About</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
 
@@ -37,199 +47,303 @@
       <div class="lang-switch" aria-label="Language switcher">
         <button class="lang-btn active" data-lang="fr">FR</button>
         <button class="lang-btn" data-lang="it">IT</button>
+        <button class="lang-btn" data-lang="en">EN</button>
         <button class="lang-btn" data-lang="ar">عر</button>
       </div>
       <button class="cart-button" id="cart-open" aria-label="Open cart">
-        <span>🛒</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
         <span class="cart-count" id="cart-count">0</span>
       </button>
     </div>
   </header>
 
   <main>
+    <!-- Hero -->
     <section class="hero" id="home">
-      <div class="moroccan-pattern"></div>
-      <div class="container hero-grid">
+      <div class="hero-bg-pattern" aria-hidden="true">
+        <div class="geo-grid"></div>
+      </div>
+      <div class="container hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero_eyebrow">Boutique inspirée du Maroc</p>
-          <h1 data-i18n="hero_title">Produits marocains authentiques pour une maison pleine de caractère.</h1>
+          <div class="hero-label">
+            <span class="label-line"></span>
+            <span data-i18n="hero_eyebrow">Authentic Moroccan Craft</span>
+            <span class="label-line"></span>
+          </div>
+          <h1 data-i18n="hero_title">The Soul<br><em>of Morocco,</em><br>In Your Home.</h1>
           <p class="hero-desc" data-i18n="hero_desc">
-            Une sélection élégante d'artisanat marocain : argan, zellige, tapis, lanternes, thé et accessoires — pensée pour l'Europe.
+            Curated Moroccan artisan goods — argan, zellige, carpets, lanterns, tea & more — delivered across Europe.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#products" data-i18n="shop_now">Voir les produits</a>
-            <a class="btn btn-ghost" href="#collections" data-i18n="discover_collections">Découvrir les collections</a>
+            <a class="btn btn-primary" href="#products" data-i18n="shop_now">
+              <span>Shop Now</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#collections" data-i18n="discover_collections">View Collections</a>
           </div>
-          <div class="trust-row" aria-label="Trust badges">
-            <span data-i18n="trust_1">🇲🇦 Style marocain</span>
-            <span data-i18n="trust_2">🚚 Livraison EU</span>
-            <span data-i18n="trust_3">💬 Commande WhatsApp</span>
+          <div class="trust-badges">
+            <div class="badge"><span class="badge-icon">🇲🇦</span><span data-i18n="trust_1">Moroccan Style</span></div>
+            <div class="badge"><span class="badge-icon">✈️</span><span data-i18n="trust_2">EU Delivery</span></div>
+            <div class="badge"><span class="badge-icon">💬</span><span data-i18n="trust_3">WhatsApp Order</span></div>
           </div>
         </div>
 
-        <div class="hero-card" aria-label="Featured product card">
-          <div class="hero-product-art">🫖</div>
-          <span class="pill" data-i18n="featured_badge">Produit vedette</span>
-          <h2 data-i18n="featured_title">Rituel du Thé Marocain</h2>
-          <p data-i18n="featured_desc">Théière artisanale, verres décorés et menthe sèche pour une ambiance marocaine authentique.</p>
-          <div class="featured-price">€49,90</div>
-          <button class="btn btn-primary add-featured" data-product-id="tea-set" data-i18n="add_to_cart">Ajouter au panier</button>
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-art">🫖</div>
+            <div class="showcase-badge" data-i18n="featured_badge">✦ Featured</div>
+            <div class="showcase-info">
+              <p class="showcase-category" data-i18n="home_label">Home & Tea</p>
+              <h2 data-i18n="featured_title">Moroccan Tea Ritual</h2>
+              <p data-i18n="featured_desc">Handcrafted teapot, decorated glasses & dried mint for an authentic Moroccan atmosphere.</p>
+              <div class="showcase-footer">
+                <strong class="showcase-price">€49,90</strong>
+                <button class="btn btn-primary add-featured" data-product-id="tea-set" data-i18n="add_to_cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="floating-tag tag-top">
+            <span>★ 4.9</span>
+            <span data-i18n="top_rated">Top Rated</span>
+          </div>
+          <div class="floating-tag tag-bottom">
+            <span>🚚</span>
+            <span data-i18n="fast_ship">Ships in 3–5 days</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-line" aria-hidden="true">
+        <div class="scroll-ornament">◆</div>
+      </div>
+    </section>
+
+    <!-- Value Props -->
+    <section class="section pillars">
+      <div class="container pillars-grid">
+        <div class="pillar">
+          <div class="pillar-num">01</div>
+          <h3 data-i18n="benefit_1_title">Premium Atmosphere</h3>
+          <p data-i18n="benefit_1_desc">Warm palette inspired by Marrakech medina, desert dunes and Fès zellige.</p>
+        </div>
+        <div class="pillar-divider" aria-hidden="true">◆</div>
+        <div class="pillar">
+          <div class="pillar-num">02</div>
+          <h3 data-i18n="benefit_2_title">Flexible Catalogue</h3>
+          <p data-i18n="benefit_2_desc">Products are fully editable in the JS file — no HTML changes needed.</p>
+        </div>
+        <div class="pillar-divider" aria-hidden="true">◆</div>
+        <div class="pillar">
+          <div class="pillar-num">03</div>
+          <h3 data-i18n="benefit_3_title">Simple Checkout</h3>
+          <p data-i18n="benefit_3_desc">Local cart with WhatsApp checkout — perfect for a first market test.</p>
         </div>
       </div>
     </section>
 
-    <section class="section benefits">
-      <div class="container benefits-grid">
-        <article>
-          <span class="benefit-icon">✦</span>
-          <h3 data-i18n="benefit_1_title">Ambiance premium</h3>
-          <p data-i18n="benefit_1_desc">Un design chaud avec couleurs inspirées de Marrakech, du désert et du zellige.</p>
-        </article>
-        <article>
-          <span class="benefit-icon">✦</span>
-          <h3 data-i18n="benefit_2_title">Catalogue flexible</h3>
-          <p data-i18n="benefit_2_desc">Produits faciles à modifier dans le fichier JavaScript sans toucher au HTML.</p>
-        </article>
-        <article>
-          <span class="benefit-icon">✦</span>
-          <h3 data-i18n="benefit_3_title">Panier simple</h3>
-          <p data-i18n="benefit_3_desc">Panier local avec commande par WhatsApp, parfait pour une première démo.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="products">
-      <div class="container section-head">
-        <p class="eyebrow" data-i18n="products_eyebrow">Catalogue</p>
-        <h2 data-i18n="products_title">Produits à vendre</h2>
-        <p data-i18n="products_desc">Commence avec ces produits demo, puis on remplace par tes vrais produits, photos et prix.</p>
-      </div>
-
-      <div class="container shop-toolbar">
-        <div class="search-box">
-          <span>⌕</span>
-          <input id="search-input" type="search" placeholder="Rechercher un produit..." data-i18n-placeholder="search_placeholder" />
+    <!-- Products -->
+    <section class="section products-section" id="products">
+      <div class="container section-header">
+        <div class="section-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span data-i18n="products_eyebrow">Our Catalogue</span>
+          <span class="eyebrow-line"></span>
         </div>
-        <div class="filters" id="category-filters"></div>
+        <h2 data-i18n="products_title">Artisan Products</h2>
+        <p data-i18n="products_desc">Demo products to start — replace with your real items, photos and prices.</p>
+      </div>
+
+      <div class="container shop-bar">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input id="search-input" type="search" placeholder="Search products..." data-i18n-placeholder="search_placeholder" />
+        </div>
+        <div class="filter-chips" id="category-filters"></div>
       </div>
 
       <div class="container product-grid" id="product-grid"></div>
     </section>
 
-    <section class="section collections" id="collections">
-      <div class="container section-head light">
-        <p class="eyebrow" data-i18n="collections_eyebrow">Collections</p>
-        <h2 data-i18n="collections_title">Un thème 100% Maroc</h2>
-      </div>
-      <div class="container collection-grid">
-        <article class="collection-card red">
-          <span>🏺</span>
-          <h3 data-i18n="col_1_title">Artisanat</h3>
-          <p data-i18n="col_1_desc">Pièces décoratives, zellige, poterie, paniers et objets faits main.</p>
-        </article>
-        <article class="collection-card green">
-          <span>🌿</span>
-          <h3 data-i18n="col_2_title">Bien-être</h3>
-          <p data-i18n="col_2_desc">Argan, savon noir, parfums d'ambiance et soins naturels.</p>
-        </article>
-        <article class="collection-card gold">
-          <span>🫖</span>
-          <h3 data-i18n="col_3_title">Thé & maison</h3>
-          <p data-i18n="col_3_desc">Verres, plateaux, théières, lanternes et accessoires pour recevoir.</p>
-        </article>
+    <!-- Collections -->
+    <section class="section collections-section" id="collections">
+      <div class="collections-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header light">
+          <div class="section-eyebrow light">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="collections_eyebrow">Collections</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 data-i18n="collections_title">100% Morocco</h2>
+        </div>
+        <div class="collections-grid">
+          <article class="coll-card coll-red">
+            <div class="coll-icon">🏺</div>
+            <div class="coll-body">
+              <h3 data-i18n="col_1_title">Craftsmanship</h3>
+              <p data-i18n="col_1_desc">Decorative pieces, zellige, pottery, baskets and handmade objects.</p>
+            </div>
+            <div class="coll-arrow">→</div>
+          </article>
+          <article class="coll-card coll-green">
+            <div class="coll-icon">🌿</div>
+            <div class="coll-body">
+              <h3 data-i18n="col_2_title">Wellness</h3>
+              <p data-i18n="col_2_desc">Argan, black soap, ambient fragrances and natural skincare.</p>
+            </div>
+            <div class="coll-arrow">→</div>
+          </article>
+          <article class="coll-card coll-gold">
+            <div class="coll-icon">🫖</div>
+            <div class="coll-body">
+              <h3 data-i18n="col_3_title">Tea & Home</h3>
+              <p data-i18n="col_3_desc">Glasses, trays, teapots, lanterns and hosting accessories.</p>
+            </div>
+            <div class="coll-arrow">→</div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow" data-i18n="about_eyebrow">Concept</p>
-          <h2 data-i18n="about_title">Une vitrine e-commerce prête pour tester le marché.</h2>
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+        <div class="about-left">
+          <div class="section-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="about_eyebrow">The Concept</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 data-i18n="about_title">An e-commerce showcase ready to test the market.</h2>
         </div>
-        <div class="about-copy">
+        <div class="about-right">
           <p data-i18n="about_p1">
-            Ce site est une première version statique hébergée sur GitHub Pages. Il peut servir de vitrine pour tester les produits, recevoir les commandes par WhatsApp et préparer un futur Shopify/Stripe.
+            This is a first static version hosted on GitHub Pages. It serves as a storefront to test products, receive WhatsApp orders, and prepare for a future Shopify or Stripe integration.
           </p>
           <p data-i18n="about_p2">
-            La prochaine étape sera d'ajouter tes vraies photos, les descriptions finales, les conditions de livraison, puis une solution de paiement.
+            Next steps: add your real photos, final descriptions, delivery terms, then a payment solution.
           </p>
-          <div class="mini-stats">
-            <div><strong>8</strong><span data-i18n="stat_products">Produits demo</span></div>
-            <div><strong>3</strong><span data-i18n="stat_langs">Langues</span></div>
-            <div><strong>1</strong><span data-i18n="stat_checkout">Checkout WhatsApp</span></div>
+          <div class="stats-row">
+            <div class="stat">
+              <strong>8</strong>
+              <span data-i18n="stat_products">Demo Products</span>
+            </div>
+            <div class="stat">
+              <strong>4</strong>
+              <span data-i18n="stat_langs">Languages</span>
+            </div>
+            <div class="stat">
+              <strong>1</strong>
+              <span data-i18n="stat_checkout">WhatsApp Checkout</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow" data-i18n="contact_eyebrow">Contact</p>
-          <h2 data-i18n="contact_title">Besoin d'un produit ou d'une commande spéciale ?</h2>
-          <p data-i18n="contact_desc">Envoie un message et on prépare la commande. Le panier peut aussi générer un message WhatsApp automatiquement.</p>
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-pattern" aria-hidden="true"></div>
+      <div class="container contact-layout">
+        <div class="contact-left">
+          <div class="section-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="contact_eyebrow">Contact</span>
+            <span class="eyebrow-line"></span>
+          </div>
+          <h2 data-i18n="contact_title">Need a product or a special order?</h2>
+          <p data-i18n="contact_desc">Send a message and we'll prepare the order. The cart can also generate a WhatsApp message automatically.</p>
+          <div class="contact-social">
+            <div class="social-item">
+              <span>📱</span>
+              <span>WhatsApp</span>
+            </div>
+            <div class="social-item">
+              <span>📦</span>
+              <span data-i18n="trust_2">EU Delivery</span>
+            </div>
+          </div>
         </div>
-        <form class="contact-form" id="contact-form">
-          <label>
-            <span data-i18n="form_name">Nom</span>
-            <input id="name" type="text" required />
-          </label>
-          <label>
-            <span>Email</span>
-            <input id="email" type="email" required />
-          </label>
-          <label>
-            <span data-i18n="form_message">Message</span>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name" data-i18n="form_name">Name</label>
+            <input id="name" type="text" required autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" type="email" required autocomplete="email" />
+          </div>
+          <div class="form-field">
+            <label for="message" data-i18n="form_message">Message</label>
             <textarea id="message" rows="4" required></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit" data-i18n="send_message">Préparer le message</button>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit" data-i18n="send_message">Send via WhatsApp</button>
           <p class="form-notice" id="form-notice"></p>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- Cart Drawer -->
   <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
     <div class="cart-head">
       <div>
-        <p class="eyebrow" data-i18n="cart_eyebrow">Panier</p>
-        <h3 data-i18n="cart_title">Votre commande</h3>
+        <p class="drawer-eyebrow" data-i18n="cart_eyebrow">Your Cart</p>
+        <h3 data-i18n="cart_title">Order Summary</h3>
       </div>
-      <button class="icon-btn" id="cart-close" aria-label="Close cart">×</button>
+      <button class="icon-btn" id="cart-close" aria-label="Close cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
     </div>
     <div class="cart-items" id="cart-items"></div>
     <div class="cart-footer">
-      <div class="cart-total">
+      <div class="cart-total-row">
         <span data-i18n="total">Total</span>
         <strong id="cart-total">€0,00</strong>
       </div>
-      <a class="btn btn-primary btn-full" id="whatsapp-checkout" href="#" target="_blank" rel="noopener" data-i18n="checkout_whatsapp">Commander sur WhatsApp</a>
-      <button class="btn btn-ghost btn-full" id="cart-clear" data-i18n="clear_cart">Vider le panier</button>
+      <a class="btn btn-primary btn-full" id="whatsapp-checkout" href="#" target="_blank" rel="noopener" data-i18n="checkout_whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        <span data-i18n="checkout_whatsapp">Order via WhatsApp</span>
+      </a>
+      <button class="btn btn-ghost btn-full" id="cart-clear" data-i18n="clear_cart">Clear Cart</button>
     </div>
   </aside>
   <div class="overlay" id="overlay"></div>
 
-  <div class="modal" id="product-modal" aria-hidden="true">
+  <!-- Product Modal -->
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog">
     <div class="modal-card">
-      <button class="icon-btn modal-close" id="modal-close">×</button>
-      <div class="modal-art" id="modal-art"></div>
-      <div>
-        <span class="pill" id="modal-category"></span>
+      <button class="modal-close-btn" id="modal-close" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-visual" id="modal-art"></div>
+      <div class="modal-details">
+        <span class="modal-pill" id="modal-category"></span>
         <h3 id="modal-title"></h3>
         <p id="modal-desc"></p>
-        <ul id="modal-features"></ul>
-        <div class="modal-bottom">
-          <strong id="modal-price"></strong>
-          <button class="btn btn-primary" id="modal-add" data-i18n="add_to_cart">Ajouter au panier</button>
+        <ul class="modal-features" id="modal-features"></ul>
+        <div class="modal-footer">
+          <strong class="modal-price" id="modal-price"></strong>
+          <button class="btn btn-primary" id="modal-add" data-i18n="add_to_cart">Add to Cart</button>
         </div>
       </div>
     </div>
   </div>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark">◆</span><span class="brand-text">Atlas Souk</span></a>
-      <p data-i18n="footer_copy">© 2026 Atlas Souk — Boutique marocaine demo.</p>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <a class="brand footer-brand" href="#home">
+        <div class="brand-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><polygon points="16,2 20,12 30,12 22,18 25,30 16,24 7,30 10,18 2,12 12,12" fill="currentColor" opacity="0.9"/></svg>
+        </div>
+        <span class="brand-text">Atlas Souk</span>
+      </a>
+      <p data-i18n="footer_copy">© 2026 Atlas Souk — Moroccan boutique.</p>
+      <div class="footer-links">
+        <a href="#products" data-i18n="nav_products">Shop</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
     </div>
   </footer>
 
